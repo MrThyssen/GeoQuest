@@ -3,8 +3,8 @@
   Template for the macOS .app bundle. The release workflow copies this to
   GeoQuest.app/Contents/Info.plist and replaces __VERSION__ with the release version.
 
-  No CFBundleIconFile is declared because the project has no .icns yet, so macOS
-  shows the generic application icon.
+  CFBundleIconFile names Assets/AppIcon/geoquest.icns, which the workflow copies to
+  GeoQuest.app/Contents/Resources.
 -->
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -20,6 +20,9 @@
 
     <key>CFBundleExecutable</key>
     <string>GeoQuest</string>
+
+    <key>CFBundleIconFile</key>
+    <string>geoquest.icns</string>
 
     <key>CFBundlePackageType</key>
     <string>APPL</string>

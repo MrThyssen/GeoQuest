@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  GeoQuest app icon source. The committed geoquest.png (window), .ico (Windows .exe) and
+  .icns (macOS bundle) were rasterised from it; after editing, re-export all three.
+
+  Drawn on Apple's 1024 icon grid: the tile is 824 square at an offset of 100, so the
+  .icns keeps that transparent margin like every other app in the Dock. The PNG and .ico
+  are cropped to the tile, where the margin would only make the icon smaller.
+  Colours are the game's own, from Styles/Theme.axaml.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7CC9F0"/>
+      <stop offset="0.55" stop-color="#A8E0FB"/>
+      <stop offset="1" stop-color="#CFEEFF"/>
+    </linearGradient>
+    <radialGradient id="ocean" cx="0.38" cy="0.34" r="0.75">
+      <stop offset="0" stop-color="#5FC3FF"/>
+      <stop offset="0.6" stop-color="#2F8FE0"/>
+      <stop offset="1" stop-color="#1C5FA8"/>
+    </radialGradient>
+    <radialGradient id="land" cx="0.38" cy="0.34" r="0.8">
+      <stop offset="0" stop-color="#7BE39A"/>
+      <stop offset="0.6" stop-color="#4CD07A"/>
+      <stop offset="1" stop-color="#2E9E57"/>
+    </radialGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7A6E"/>
+      <stop offset="1" stop-color="#E0443C"/>
+    </linearGradient>
+    <clipPath id="globe">
+      <circle cx="500" cy="560" r="290"/>
+    </clipPath>
+  </defs>
+
+  <!-- Tile -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#sky)"/>
+
+  <!-- A few clouds drifting past -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="250" cy="230" rx="70" ry="30"/>
+    <ellipse cx="290" cy="210" rx="50" ry="34"/>
+    <ellipse cx="790" cy="760" rx="62" ry="26"/>
+    <ellipse cx="820" cy="742" rx="42" ry="28"/>
+  </g>
+
+  <!-- Shadow under the globe -->
+  <ellipse cx="500" cy="872" rx="230" ry="26" fill="#14415E" opacity="0.18"/>
+
+  <!-- Globe -->
+  <circle cx="500" cy="560" r="300" fill="#14415E"/>
+  <circle cx="500" cy="560" r="290" fill="url(#ocean)"/>
+
+  <g clip-path="url(#globe)">
+    <!-- Graticule -->
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="6">
+      <ellipse cx="500" cy="560" rx="290" ry="100"/>
+      <line x1="200" y1="560" x2="800" y2="560"/>
+      <ellipse cx="500" cy="560" rx="110" ry="290"/>
+      <ellipse cx="500" cy="560" rx="220" ry="290"/>
+      <line x1="500" y1="260" x2="500" y2="860"/>
+    </g>
+
+    <!-- Continents, playful rather than precise -->
+    <g fill="url(#land)" stroke="#2E9E57" stroke-width="8" stroke-linejoin="round">
+      <!-- North America -->
+      <path d="M250 330 C300 290 380 280 440 300 C470 310 480 340 460 360
+               C440 380 450 410 420 430 C395 447 380 470 360 490
+               C345 505 320 500 310 480 C300 455 280 450 260 440
+               C235 425 215 400 220 370 C225 350 235 340 250 330 Z"/>
+      <!-- South America -->
+      <path d="M380 530 C410 515 450 525 470 550 C490 575 485 610 470 640
+               C455 670 445 710 425 750 C415 770 395 775 390 755
+               C385 720 380 690 365 660 C350 630 345 590 355 560
+               C360 545 368 537 380 530 Z"/>
+      <!-- Europe and Africa -->
+      <path d="M590 330 C620 310 670 315 700 335 C720 350 715 375 690 385
+               C670 393 660 410 680 425 C710 440 750 450 760 490
+               C770 530 750 570 725 600 C700 630 690 670 665 705
+               C650 725 625 720 615 695 C605 665 610 630 595 600
+               C580 570 560 545 565 510 C570 480 595 460 590 430
+               C585 400 565 380 570 355 C573 343 580 336 590 330 Z"/>
+      <!-- An island to aim for -->
+      <path d="M800 640 C815 630 835 640 830 660 C826 676 805 680 798 665
+               C794 655 794 646 800 640 Z"/>
+    </g>
+
+    <!-- Shading: light top left, dusk bottom right -->
+    <circle cx="500" cy="560" r="290" fill="none" stroke="#0E3A6B" stroke-opacity="0.25" stroke-width="60"/>
+    <ellipse cx="400" cy="420" rx="130" ry="70" fill="#FFFFFF" opacity="0.22" transform="rotate(-30 400 420)"/>
+  </g>
+
+  <!-- Map pin dropped on Africa -->
+  <ellipse cx="665" cy="560" rx="38" ry="12" fill="#14415E" opacity="0.35"/>
+  <path d="M665 560 C630 500 572 455 572 380 A93 93 0 1 1 758 380
+           C758 455 700 500 665 560 Z"
+        fill="url(#pin)" stroke="#C9342D" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="665" cy="380" r="38" fill="#FFFFFF"/>
+  <ellipse cx="630" cy="330" rx="22" ry="12" fill="#FFFFFF" opacity="0.45" transform="rotate(-35 630 330)"/>
+
+  <!-- A gold star for the high score -->
+  <path d="M820 205 L836 245 L879 248 L846 275 L857 317 L820 294 L783 317 L794 275 L761 248 L804 245 Z"
+        fill="#FFC83D" stroke="#E0A422" stroke-width="8" stroke-linejoin="round"/>
+</svg>

@@ -154,6 +154,7 @@ jobs:
             -o "$APP/Contents/MacOS"
 
           sed "s/__VERSION__/$VERSION/g" build/macos/Info.plist > "$APP/Contents/Info.plist"
+          cp Assets/AppIcon/geoquest.icns "$APP/Contents/Resources/geoquest.icns"
 
           chmod +x "$APP/Contents/MacOS/GeoQuest"
 

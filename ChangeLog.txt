@@ -1,5 +1,8 @@
 Changelog
 
+1.5.0
+- Added icon for application
+
 1.4.0
 - Added Find the City: a capital is named and you drop a pin on a world map, scored by how close you land
 - All four modes work for it; in Recall the city is marked and you name it

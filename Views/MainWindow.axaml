@@ -6,7 +6,7 @@
         mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="720"
         x:Class="GeoQuest.Views.MainWindow"
         x:DataType="vm:MainWindowViewModel"
-        Icon="/Assets/avalonia-logo.ico"
+        Icon="/Assets/AppIcon/geoquest.png"
         Width="1150" Height="800"
         MinWidth="560" MinHeight="540"
         WindowStartupLocation="CenterScreen"

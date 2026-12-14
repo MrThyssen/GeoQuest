@@ -4,6 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\AppIcon\geoquest.ico</ApplicationIcon>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
     <Platforms>AnyCPU;x64</Platforms>
   </PropertyGroup>
@@ -43,8 +44,9 @@
 
   <ItemGroup>
     <!-- SVGs are conversion sources only. The app ships the rasterised PNGs, so it
-         needs no SVG rendering dependency. See tools/FlagConverter. -->
-    <AvaloniaResource Include="Assets\**" Exclude="Assets\Flags\*.svg" />
+         needs no SVG rendering dependency. See tools/FlagConverter.
+         The .ico and .icns belong to the .exe and the .app bundle, not to the window. -->
+    <AvaloniaResource Include="Assets\**" Exclude="Assets\Flags\*.svg;Assets\AppIcon\*.svg;Assets\AppIcon\*.ico;Assets\AppIcon\*.icns" />
   </ItemGroup>
 
   <ItemGroup>

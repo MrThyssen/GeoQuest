@@ -29,6 +29,8 @@ public partial class App : Application
 
             // The shell owns the running game and its two dispatcher timers.
             desktop.ShutdownRequested += (_, _) => shell.Dispose();
+
+            MacDockIcon.Apply();
         }
 
         base.OnFrameworkInitializationCompleted();
